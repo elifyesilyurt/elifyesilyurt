@@ -3,9 +3,9 @@
 <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/boot.gif" alt="Animated terminal boot sequence — Elif Yeşilyurt" width="100%">
 
 <p>
-  <a href="#agent-builder">🚀 Projects</a> ·
-  <a href="#agent-researcher">🧠 Focus</a> ·
-  <a href="#agent-analyst">📊 Activity</a> ·
+  <a href="#agent-builder">🌸 Projects</a> ·
+  <a href="#agent-researcher">💜 Focus</a> ·
+  <a href="#agent-analyst">✨ Activity</a> ·
   <a href="https://www.linkedin.com/in/elifyesilyurtt/">LinkedIn</a> ·
   <a href="mailto:elifyesilyurt000@gmail.com">Email</a>
 </p>
@@ -23,11 +23,11 @@ I’m **Elif Yeşilyurt**, a Software Engineering student at Istanbul Health and
 I’m especially interested in what makes an AI application trustworthy in practice: relevant context, careful preprocessing, clear validation and evaluation that catches regressions.
   
 <p align="center">
-  <a href="#agent-orchestrator"><img src="https://img.shields.io/badge/01-orchestrator-20C9B7?style=for-the-badge&labelColor=111820" alt="Orchestrator"></a>
-  <a href="#agent-researcher"><img src="https://img.shields.io/badge/02-researcher-BE6BEB?style=for-the-badge&labelColor=111820" alt="Researcher"></a>
-  <a href="#agent-builder"><img src="https://img.shields.io/badge/03-builder-42D66B?style=for-the-badge&labelColor=111820" alt="Builder"></a>
-  <a href="#agent-analyst"><img src="https://img.shields.io/badge/04-analyst-F5B82E?style=for-the-badge&labelColor=111820" alt="Analyst"></a>
-  <a href="#agent-archivist"><img src="https://img.shields.io/badge/05-archivist-6F9299?style=for-the-badge&labelColor=111820" alt="Archivist"></a>
+  <a href="#agent-orchestrator"><img src="https://img.shields.io/badge/01-orchestrator-E56FA8?style=for-the-badge&labelColor=201720" alt="Orchestrator"></a>
+  <a href="#agent-researcher"><img src="https://img.shields.io/badge/02-researcher-BA83E8?style=for-the-badge&labelColor=201720" alt="Researcher"></a>
+  <a href="#agent-builder"><img src="https://img.shields.io/badge/03-builder-F28C9B?style=for-the-badge&labelColor=201720" alt="Builder"></a>
+  <a href="#agent-analyst"><img src="https://img.shields.io/badge/04-analyst-E9B85C?style=for-the-badge&labelColor=201720" alt="Analyst"></a>
+  <a href="#agent-archivist"><img src="https://img.shields.io/badge/05-archivist-9C879B?style=for-the-badge&labelColor=201720" alt="Archivist"></a>
 </p>
 
 ---
@@ -111,12 +111,13 @@ Designed and built a child-focused website for “Meraklı Kıvılcımlar,” a 
 ## agent analyst
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution graph" width="100%">
+  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Animated contribution graph — light theme" width="100%">
+  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Animated contribution graph — dark theme" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&show_icons=true&theme=transparent&hide_border=true&title_color=20C9B7&icon_color=42D66B&text_color=C7D8DC" alt="GitHub statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&layout=compact&theme=transparent&hide_border=true&title_color=BE6BEB&text_color=C7D8DC" alt="Top languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&show_icons=true&theme=transparent&hide_border=true&title_color=E56FA8&icon_color=BA83E8&text_color=DCC9D6" alt="GitHub statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&layout=compact&theme=transparent&hide_border=true&title_color=BA83E8&text_color=DCC9D6" alt="Top languages">
 </p>
 
 **AI & vision** · Python · PyTorch · YOLOv8 · SAM · OpenCV · TensorFlow  
