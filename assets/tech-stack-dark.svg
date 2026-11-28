@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="438" viewBox="0 0 1100 438" role="img" aria-labelledby="t d">
+<title id="t">Elif Yeşilyurt — tech stack terminal</title><desc id="d">Terminal-style categorized list of AI, RAG, data science and software tools.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#201720"/><stop offset="1" stop-color="#17121b"/></linearGradient><linearGradient id="top" x2="1"><stop stop-color="#e56fa8"/><stop offset=".5" stop-color="#ba83e8"/><stop offset="1" stop-color="#f28c9b"/></linearGradient></defs>
+<rect x="2" y="2" width="1096" height="434" rx="20" fill="url(#bg)" stroke="#593c54" stroke-width="2"/><path d="M22 2h1056" stroke="url(#top)" stroke-width="4"/>
+<circle cx="31" cy="29" r="7" fill="#ef6c7a"/><circle cx="55" cy="29" r="7" fill="#e9b85c"/><circle cx="79" cy="29" r="7" fill="#68ca8b"/><text x="108" y="36" fill="#b998af" font-family="monospace" font-size="17">elif.runtime — skill matrix</text><circle cx="1007" cy="29" r="5" fill="#68ca8b"/><text x="1022" y="35" fill="#68ca8b" font-family="monospace" font-size="13">LOADED</text>
+<text x="34" y="82" fill="#e56fa8" font-family="monospace" font-size="16">$ cat ~/elif/tech-stack</text>
+<g font-family="monospace">
+<text x="36" y="126" fill="#ba83e8" font-size="15">[01]</text><text x="93" y="126" fill="#f7ddec" font-size="18" font-weight="bold">AI &amp; COMPUTER VISION</text><text x="94" y="157" fill="#e9b7d1" font-size="15">Python · PyTorch · YOLOv8 · SAM · OpenCV · TensorFlow · scikit-learn</text>
+<path d="M34 174h1032" stroke="#3d2b3b"/>
+<text x="36" y="211" fill="#e56fa8" font-size="15">[02]</text><text x="93" y="211" fill="#f7ddec" font-size="18" font-weight="bold">LLM &amp; RETRIEVAL</text><text x="94" y="242" fill="#e9b7d1" font-size="15">Claude API · Microsoft Foundry Local · RAG · Pydantic · SQLite · Streamlit</text>
+<path d="M34 259h1032" stroke="#3d2b3b"/>
+<text x="36" y="296" fill="#f28c9b" font-size="15">[03]</text><text x="93" y="296" fill="#f7ddec" font-size="18" font-weight="bold">DATA SCIENCE</text><text x="94" y="327" fill="#e9b7d1" font-size="15">Pandas · NumPy · Plotly · Seaborn</text>
+<path d="M34 344h1032" stroke="#3d2b3b"/>
+<text x="36" y="381" fill="#e9b85c" font-size="15">[04]</text><text x="93" y="381" fill="#f7ddec" font-size="18" font-weight="bold">SOFTWARE &amp; TOOLS</text><text x="94" y="412" fill="#e9b7d1" font-size="15">C · C++ · Git · GitHub Actions · VS Code · Google Colab · AWS SAA</text>
+</g></svg>

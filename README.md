@@ -120,10 +120,11 @@ Designed and built a child-focused website for “Meraklı Kıvılcımlar,” a 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&layout=compact&theme=transparent&hide_border=true&title_color=BA83E8&text_color=DCC9D6" alt="Top languages">
 </p>
 
-**AI & vision** · Python · PyTorch · YOLOv8 · SAM · OpenCV · TensorFlow  
-**LLM & retrieval** · Claude API · Microsoft Foundry Local · RAG · SQLite · Pydantic  
-**Data** · Pandas · NumPy · Plotly · Seaborn  
-**Development** · C · C++ · Git · GitHub Actions · AWS Solutions Architect Associate
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/tech-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/tech-stack-light.svg">
+  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/tech-stack-light.svg" alt="Elif's technology stack, displayed as a terminal dashboard" width="100%">
+</picture>
 
 ---
 
