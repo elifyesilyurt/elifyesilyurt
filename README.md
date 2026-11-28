@@ -27,11 +27,11 @@ I’m **Elif Yeşilyurt**, a Software Engineering student at Istanbul Health and
 I’m especially interested in what makes an AI application trustworthy in practice: relevant context, careful preprocessing, clear validation and evaluation that catches regressions.
   
 <p align="center">
-  <a href="#agent-orchestrator">🌸 Orchestrator</a> &nbsp;·&nbsp;
-  <a href="#agent-researcher">💜 Researcher</a> &nbsp;·&nbsp;
-  <a href="#agent-builder">🌷 Builder</a> &nbsp;·&nbsp;
-  <a href="#agent-analyst">✨ Analyst</a> &nbsp;·&nbsp;
-  <a href="#agent-archivist">📚 Archivist</a>
+  <a href="#agent-orchestrator"><img src="https://img.shields.io/badge/01-orchestrator-E56FA8?style=for-the-badge&labelColor=201720" alt="Orchestrator"></a>
+  <a href="#agent-researcher"><img src="https://img.shields.io/badge/02-researcher-BA83E8?style=for-the-badge&labelColor=201720" alt="Researcher"></a>
+  <a href="#agent-builder"><img src="https://img.shields.io/badge/03-builder-F28C9B?style=for-the-badge&labelColor=201720" alt="Builder"></a>
+  <a href="#agent-analyst"><img src="https://img.shields.io/badge/04-analyst-E9B85C?style=for-the-badge&labelColor=201720" alt="Analyst"></a>
+  <a href="#agent-archivist"><img src="https://img.shields.io/badge/05-archivist-9C879B?style=for-the-badge&labelColor=201720" alt="Archivist"></a>
 </p>
 
 ---
@@ -120,16 +120,8 @@ Designed and built a child-focused website for “Meraklı Kıvılcımlar,” a 
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&amp;show_icons=true&amp;hide_border=true&amp;bg_color=17121B&amp;title_color=F27DB2&amp;icon_color=CA9AEF&amp;text_color=EBDDE7&amp;ring_color=E56FA8">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&amp;show_icons=true&amp;hide_border=true&amp;bg_color=FFF8FC&amp;title_color=C63F82&amp;icon_color=9250BD&amp;text_color=493648&amp;ring_color=D94E91">
-    <img src="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&amp;show_icons=true&amp;hide_border=true&amp;bg_color=FFF8FC&amp;title_color=C63F82&amp;icon_color=9250BD&amp;text_color=493648&amp;ring_color=D94E91" alt="GitHub statistics">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&amp;layout=compact&amp;hide_border=true&amp;bg_color=17121B&amp;title_color=CA9AEF&amp;text_color=EBDDE7">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&amp;layout=compact&amp;hide_border=true&amp;bg_color=FFF8FC&amp;title_color=9250BD&amp;text_color=493648">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&amp;layout=compact&amp;hide_border=true&amp;bg_color=FFF8FC&amp;title_color=9250BD&amp;text_color=493648" alt="Top languages">
-  </picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&show_icons=true&theme=transparent&hide_border=true&title_color=E56FA8&icon_color=BA83E8&text_color=DCC9D6" alt="GitHub statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&layout=compact&theme=transparent&hide_border=true&title_color=BA83E8&text_color=DCC9D6" alt="Top languages">
 </p>
 
 <picture>

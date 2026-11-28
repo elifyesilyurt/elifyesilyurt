@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="390" viewBox="0 0 1100 390" role="img" aria-labelledby="title desc">
+  <title id="title">Elif Yeşilyurt — Applied AI workspace</title>
+  <desc id="desc">A dark technical dashboard showing AI, retrieval, computer vision and data science focus areas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1117"/><stop offset="1" stop-color="#101d24"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop stop-color="#20c9b7"/><stop offset=".5" stop-color="#be6beb"/><stop offset="1" stop-color="#42d66b"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#29414a" opacity=".62"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="1" y="1" width="1098" height="388" rx="22" fill="url(#bg)" stroke="#233b42" stroke-width="2"/>
+  <rect x="2" y="2" width="1096" height="245" rx="20" fill="url(#grid)"/>
+  <path d="M2 247h1096" stroke="#233b42" stroke-width="2"/>
+  <circle cx="31" cy="29" r="7" fill="#ef5b56"/><circle cx="55" cy="29" r="7" fill="#e9b63e"/><circle cx="79" cy="29" r="7" fill="#42c96b"/>
+  <text x="112" y="36" fill="#80a7ad" font-family="monospace" font-size="18" letter-spacing="1.5">elif.workspace — applied AI &amp; engineering</text>
+  <circle cx="1016" cy="29" r="6" fill="#42d66b" filter="url(#glow)"/><text x="1032" y="36" fill="#42d66b" font-family="monospace" font-size="15" font-weight="bold">ONLINE</text>
+  <text x="36" y="91" fill="#20c9b7" font-family="monospace" font-size="20">$ ./build --profile elif</text>
+  <g font-family="monospace" font-size="17">
+    <text x="42" y="132" fill="#42d66b">[ ready ]</text><text x="153" y="132" fill="#d3e6e2">retrieval</text><text x="278" y="132" fill="#64878e">RAG · context · evaluation</text><circle cx="533" cy="126" r="5" fill="#20c9b7"/>
+    <text x="42" y="169" fill="#42d66b">[ ready ]</text><text x="153" y="169" fill="#d3e6e2">vision</text><text x="278" y="169" fill="#64878e">segmentation · pose estimation</text><circle cx="533" cy="163" r="5" fill="#be6beb"/>
+    <text x="42" y="206" fill="#42d66b">[ ready ]</text><text x="153" y="206" fill="#d3e6e2">engineering</text><text x="278" y="206" fill="#64878e">Python · PyTorch · cloud</text><circle cx="533" cy="200" r="5" fill="#42d66b"/>
+  </g>
+  <g fill="none" stroke-width="2.5" stroke-dasharray="5 8" opacity=".9">
+    <path d="M593 157h92v-54h69" stroke="#20c9b7"/><path d="M593 157h92v3h69" stroke="#be6beb"/><path d="M593 157h92v61h69" stroke="#42d66b"/>
+  </g>
+  <g font-family="monospace" font-size="14">
+    <rect x="755" y="85" width="218" height="38" rx="10" fill="#101a20" stroke="#244149"/><circle cx="773" cy="104" r="5" fill="#20c9b7"/><text x="788" y="110" fill="#9bbbc0">RAG &amp; local models</text>
+    <rect x="755" y="141" width="218" height="38" rx="10" fill="#101a20" stroke="#244149"/><circle cx="773" cy="160" r="5" fill="#be6beb"/><text x="788" y="166" fill="#9bbbc0">computer vision</text>
+    <rect x="755" y="198" width="218" height="38" rx="10" fill="#101a20" stroke="#244149"/><circle cx="773" cy="217" r="5" fill="#42d66b"/><text x="788" y="223" fill="#9bbbc0">data &amp; engineering</text>
+  </g>
+  <text x="38" y="293" fill="#d5e9e5" font-family="monospace" font-size="31" font-weight="bold">Elif Yeşilyurt</text>
+  <text x="310" y="292" fill="#64878e" font-family="monospace" font-size="19">@elifyesilyurt</text>
+  <text x="38" y="330" fill="#20c9b7" font-family="monospace" font-size="18">&gt; software engineering student · applied AI</text>
+  <g transform="translate(38 352)" font-family="monospace" font-size="13">
+    <rect width="180" height="26" rx="7" fill="#16242a" stroke="#20c9b7"/><text x="13" y="18" fill="#a8c8c7">RAG &amp; LLM systems</text>
+    <rect x="194" width="166" height="26" rx="7" fill="#16242a" stroke="#be6beb"/><text x="207" y="18" fill="#c9afd8">computer vision</text>
+    <rect x="374" width="148" height="26" rx="7" fill="#16242a" stroke="#42d66b"/><text x="387" y="18" fill="#a9d8b2">data science</text>
+  </g>
+  <rect x="2" y="1" width="1096" height="3" rx="2" fill="url(#line)"/>
+</svg>
