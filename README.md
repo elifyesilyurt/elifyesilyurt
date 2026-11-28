@@ -3,13 +3,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/terminal-dark.gif">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/terminal-light.gif">
-  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/terminal-light.gif" alt="Animated terminal profile with sequential output and visible AI context flow" width="100%">
+  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/terminal-light.gif" alt="Elif's animated terminal profile, showing her AI focus areas and context flow" width="100%">
 </picture>
 
 <p>
-  <a href="#agent-builder">🌸 Projects</a> ·
-  <a href="#agent-researcher">💜 Focus</a> ·
-  <a href="#agent-analyst">✨ Activity</a> ·
+  <a href="#selected-projects">🌸 Projects</a> ·
+  <a href="#current-focus">💜 Focus</a> ·
+  <a href="#experience">✨ Experience</a> ·
   <a href="https://www.linkedin.com/in/elifyesilyurtt/">💼 LinkedIn</a> ·
   <a href="mailto:elifyesilyurt000@gmail.com">✉️ Email</a>
 </p>
@@ -20,149 +20,130 @@
 
 ---
 
-## agent orchestrator
+## About
 
-I’m **Elif Yeşilyurt**, a Software Engineering student at Istanbul Health and Technology University. My work sits where **applied AI, retrieval and software engineering** meet: turning data and models into practical systems that can be evaluated and improved.
+I’m **Elif Yeşilyurt**, a Software Engineering student at Istanbul Health and Technology University. I work across **applied AI, retrieval systems, computer vision and cloud**, with a focus on turning models and data into useful, testable applications.
 
-I’m especially interested in what makes an AI application trustworthy in practice: relevant context, careful preprocessing, clear validation and evaluation that catches regressions.
-  
-<p align="center">
-  <a href="#agent-orchestrator"><img src="https://img.shields.io/badge/01-orchestrator-E56FA8?style=for-the-badge&labelColor=201720" alt="Orchestrator"></a>
-  <a href="#agent-researcher"><img src="https://img.shields.io/badge/02-researcher-BA83E8?style=for-the-badge&labelColor=201720" alt="Researcher"></a>
-  <a href="#agent-builder"><img src="https://img.shields.io/badge/03-builder-F28C9B?style=for-the-badge&labelColor=201720" alt="Builder"></a>
-  <a href="#agent-analyst"><img src="https://img.shields.io/badge/04-analyst-E9B85C?style=for-the-badge&labelColor=201720" alt="Analyst"></a>
-  <a href="#agent-archivist"><img src="https://img.shields.io/badge/05-archivist-9C879B?style=for-the-badge&labelColor=201720" alt="Archivist"></a>
-</p>
+My recent work includes local RAG systems, an AI chatbot, biomedical pose estimation and image segmentation. I’m interested in the engineering around AI as much as the models themselves: retrieval quality, secure interfaces, evaluation and clear documentation.
 
----
+## Current focus
 
-## agent researcher
+- **LLM applications:** RAG, local models, semantic retrieval and evaluation
+- **Computer vision:** segmentation, object detection and pose estimation
+- **Cloud:** AWS fundamentals and cloud architecture
 
-My current focus is **LLM applications, RAG, local models and computer vision**. I have worked on local RAG pipelines with Microsoft Foundry Local, a Claude API-powered knowledge-base chatbot at Nebia Technology, and image segmentation and pose estimation projects.
-
-I earned the **AWS Certified Solutions Architect – Associate** certification in October 2026 and am preparing for the **AWS AI Practitioner** certification in November 2026.
-
----
-
-## agent builder
+## Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### [Microsoft EcoRAG Lab](https://github.com/elifyesilyurt/Microsoft-EcoRAG-Lab)
+### [EcoRAG Lab](https://github.com/elifyesilyurt/Microsoft-EcoRAG-Lab)
 
-An on-device RAG system for querying sustainability reports, built with Microsoft Foundry Local and Phi-4-mini. It combines hybrid retrieval with deterministic calculation for numeric questions.
+A fully local RAG system for corporate sustainability reports, built with Microsoft Foundry Local and Phi-4-mini. A code-based calculation layer handles numeric ESG questions.
 
-`RAG` `local LLM` `evaluation` · <sub>Python</sub>
+On a self-built 500-question benchmark, it reached **91.2% QA accuracy**; no hallucinations were observed in that evaluation set.
 
-</td>
-<td width="50%" valign="top">
-
-#### [SAM Automated Segmentation](https://github.com/elifyesilyurt/SAM-Automated-Segmentation)
-
-An image segmentation pipeline using Meta AI’s Segment Anything Model (ViT-H), with configurable mask generation for JPEG and PNG images.
-
-`computer vision` `segmentation` `deep learning` · <sub>Python</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### YOLOv8 Mouse Pose Estimation
-
-A custom YOLOv8 model for biomedical mouse pose estimation, trained with more than 5,000 labeled image frames.
-
-`YOLOv8` `pose estimation` `computer vision` · <sub>Python</sub>
+`RAG` `local AI` `evaluation` · **Python**
 
 </td>
 <td width="50%" valign="top">
 
-#### [Global Water Usage Analysis](https://github.com/elifyesilyurt/global-water-usage-analysis)
+### [SAM Automated Segmentation](https://github.com/elifyesilyurt/SAM-Automated-Segmentation)
 
-An analysis of FAO AQUASTAT data, recognized with the **Selected Project** award at Ford Otosan & Kodluyoruz. Includes interactive visualizations and data preparation.
+An image segmentation pipeline using Meta AI’s Segment Anything Model (ViT-H) and PyTorch. It supports configurable mask generation for JPEG and PNG images, with GPU-accelerated notebook workflows.
 
-`data analysis` `visualization` · <sub>Python</sub>
+`computer vision` `segmentation` `PyTorch` · **Python**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### [Çocuk Neşesi](https://cocuknesesi.com/)
+### YOLOv8 Mouse Pose Estimation
 
-Designed and built a child-focused website for “Meraklı Kıvılcımlar,” a digital sustainability magazine, with gamification and CSS animations.
+A custom YOLOv8 model for biomedical mouse pose estimation. I prepared and annotated **5,000+ image frames** and evaluated model performance with mean Average Precision.
 
-`frontend` `UI/UX` · <sub>HTML · CSS</sub>
+`YOLOv8` `pose estimation` `biomedical imaging` · **Python**
 
 </td>
 <td width="50%" valign="top">
 
-#### Experience
+### [Global Water Usage Analysis](https://github.com/elifyesilyurt/global-water-usage-analysis)
 
-**Nebia Technology** · AI Intern, one-month internship  
-**Microsoft** · Artificial Intelligence Intern (Remote)
+An analysis of UN FAO AQUASTAT water-use data from 2019–2022, with interactive Plotly dashboards. The project was selected as a top project in the Ford Otosan × Kodluyoruz W-Code 2.0 program.
 
-`applied AI` `RAG` `teamwork`
+`data analysis` `visualization` · **Python**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Çocuk Neşesi](https://cocuknesesi.com/)
+
+A child-focused website for *Meraklı Kıvılcımlar*, a digital sustainability magazine. I designed and built the site around child-friendly UI/UX, gamification and CSS animations.
+
+`frontend` `UI/UX` `accessibility` · **HTML · CSS**
+
+</td>
+<td width="50%" valign="top">
+
+### Microsoft Foundry Local RAG Pipelines
+
+During my remote AI internship at Microsoft, I designed and implemented retrieval pipelines in local Foundry environments, then documented architecture and experiment results for a distributed team.
+
+`RAG` `retrieval` `experimentation` · **AI internship**
 
 </td>
 </tr>
 </table>
 
----
+## Experience
 
-## agent analyst
+**Nebia Technology** · AI Intern · **2026**<br>
+Developed a Claude API chatbot for parents’ questions, including a curated knowledge base, server-side input validation, rate limiting, streaming responses and a mobile-friendly chat interface.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Animated snake following the same GitHub contribution calendar — light theme, refreshed every six hours" width="100%">
-  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Animated snake following the same GitHub contribution calendar — dark theme, refreshed every six hours" width="100%">
-</p>
+**Microsoft** · Artificial Intelligence Intern, Remote · **Jun–Sep 2026**<br>
+Built and iterated on RAG pipelines using local Foundry environments, collaborating remotely and documenting implementation decisions and experiment results.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&amp;show_icons=true&amp;hide_border=true&amp;bg_color=17121B&amp;title_color=F27DB2&amp;icon_color=CA9AEF&amp;text_color=EBDDE7&amp;ring_color=E56FA8">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&amp;show_icons=true&amp;hide_border=true&amp;bg_color=FFF8FC&amp;title_color=C63F82&amp;icon_color=9250BD&amp;text_color=493648&amp;ring_color=D94E91">
-    <img src="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&amp;show_icons=true&amp;hide_border=true&amp;bg_color=FFF8FC&amp;title_color=C63F82&amp;icon_color=9250BD&amp;text_color=493648&amp;ring_color=D94E91" alt="GitHub statistics">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&amp;layout=compact&amp;hide_border=true&amp;bg_color=17121B&amp;title_color=CA9AEF&amp;text_color=EBDDE7">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&amp;layout=compact&amp;hide_border=true&amp;bg_color=FFF8FC&amp;title_color=9250BD&amp;text_color=493648">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&amp;layout=compact&amp;hide_border=true&amp;bg_color=FFF8FC&amp;title_color=9250BD&amp;text_color=493648" alt="Top languages">
-  </picture>
-</p>
+## Education and certification
+
+**BSc, Software Engineering** · Istanbul Health and Technology University<br>
+2024–2029 (expected) · English-medium instruction
+
+- **AWS Certified Solutions Architect – Associate** · Earned October 2026
+- **AWS Certified AI Practitioner** · In progress
+
+## Leadership and community
+
+- **MentiGuide mentor** · One-to-one academic and career planning support for a student.
+- **AIESEC Istanbul, Organizing Committee Vice President** · Helped lead a five-day international conference with 70+ delegates from 15 countries.
+- **Değişim Liderleri Derneği, Çocuk Neşesi Co-Lead** · Mentored 8 volunteers who facilitated workshops for 80 fourth-grade students.
+- **YTU SKYLAB, ArtLab AI Summit** · Coordinated speaker communications for 10 industry speakers at a two-day summit with 1,000+ attendees.
+
+## Skills
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/tech-stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/tech-stack-light.svg">
-  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/tech-stack-light.svg" alt="Elif's technology stack, displayed as a terminal dashboard" width="100%">
+  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/tech-stack-light.svg" alt="Elif's technology stack, organized as a terminal-style skills matrix" width="100%">
 </picture>
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake.svg#gh-light-mode-only">
+    <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake.svg" alt="Contribution graph animation showing Elif's GitHub activity" width="100%">
+  </picture>
+</p>
 
 ---
 
-## agent archivist
+<div align="center">
 
-<details>
-<summary><code>▸ Repository index · live from GitHub</code></summary>
+[GitHub](https://github.com/elifyesilyurt) · [LinkedIn](https://www.linkedin.com/in/elifyesilyurtt/) · [Email](mailto:elifyesilyurt000@gmail.com)
 
-<br>
-
-- **Education:** Software Engineering, Istanbul Health and Technology University (100% English)
-- **Internships:** Nebia Technology (AI, one month); Microsoft (Artificial Intelligence, remote)
-- **Certification:** AWS Certified Solutions Architect – Associate (October 2026)
-- **Communities:** AIESEC İstanbul, Değişim Liderleri Derneği, GDG on Campus YTU
-- **Courses:** YÖK Artificial Intelligence and Machine Learning; IBM AI4Future Advanced; W-Code 2.0 Data Science & AI; Data Science & AI School
-
-<br>
-
-| repository | language | description | last push |
-| --- | --- | --- | --- |
-| _The archive is refreshed daily by GitHub Actions._ | | | |
-
-</details>
-
-<p align="center">
-  <a href="https://github.com/elifyesilyurt">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/elifyesilyurtt/">LinkedIn</a> ·
-  <a href="mailto:elifyesilyurt000@gmail.com">Email</a>
-</p>
+</div>

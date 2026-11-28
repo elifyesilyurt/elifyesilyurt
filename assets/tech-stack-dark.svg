@@ -7,9 +7,9 @@
 <g font-family="monospace">
 <text x="36" y="126" fill="#ba83e8" font-size="15">[01]</text><text x="93" y="126" fill="#f7ddec" font-size="18" font-weight="bold">AI &amp; COMPUTER VISION</text><text x="94" y="157" fill="#e9b7d1" font-size="15">Python · PyTorch · YOLOv8 · SAM · OpenCV · TensorFlow · scikit-learn</text>
 <path d="M34 174h1032" stroke="#3d2b3b"/>
-<text x="36" y="211" fill="#e56fa8" font-size="15">[02]</text><text x="93" y="211" fill="#f7ddec" font-size="18" font-weight="bold">LLM &amp; RETRIEVAL</text><text x="94" y="242" fill="#e9b7d1" font-size="15">Claude API · Microsoft Foundry Local · RAG · Pydantic · SQLite · Streamlit</text>
+<text x="36" y="211" fill="#e56fa8" font-size="15">[02]</text><text x="93" y="211" fill="#f7ddec" font-size="18" font-weight="bold">LLM &amp; RETRIEVAL</text><text x="94" y="242" fill="#f0c8dc" font-size="15">Claude API · Foundry Local · RAG · LLMs · vector embeddings · Pydantic</text>
 <path d="M34 259h1032" stroke="#3d2b3b"/>
 <text x="36" y="296" fill="#f28c9b" font-size="15">[03]</text><text x="93" y="296" fill="#f7ddec" font-size="18" font-weight="bold">DATA SCIENCE</text><text x="94" y="327" fill="#e9b7d1" font-size="15">Pandas · NumPy · Plotly · Seaborn</text>
 <path d="M34 344h1032" stroke="#3d2b3b"/>
-<text x="36" y="381" fill="#e9b85c" font-size="15">[04]</text><text x="93" y="381" fill="#f7ddec" font-size="18" font-weight="bold">SOFTWARE &amp; TOOLS</text><text x="94" y="412" fill="#e9b7d1" font-size="15">C · C++ · Git · GitHub Actions · VS Code · Google Colab · AWS SAA</text>
+<text x="36" y="381" fill="#e9b85c" font-size="15">[04]</text><text x="93" y="381" fill="#f7ddec" font-size="18" font-weight="bold">SOFTWARE &amp; TOOLS</text><text x="94" y="412" fill="#f0c8dc" font-size="15">C · C++ · AWS (S3, EC2, IAM, Lambda, RDS) · Git · GitHub Actions · Colab</text>
 </g></svg>
