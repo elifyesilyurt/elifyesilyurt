@@ -44,67 +44,67 @@ I earned the **AWS Certified Solutions Architect – Associate** certification i
 
 ---
 
-## 🌷 agent builder
+## agent builder
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🌿 [Microsoft EcoRAG Lab](https://github.com/elifyesilyurt/Microsoft-EcoRAG-Lab)
+#### [Microsoft EcoRAG Lab](https://github.com/elifyesilyurt/Microsoft-EcoRAG-Lab)
 
 An on-device RAG system for querying sustainability reports, built with Microsoft Foundry Local and Phi-4-mini. It combines hybrid retrieval with deterministic calculation for numeric questions.
 
-`🌱 RAG` `🏠 local LLM` `📊 evaluation` · <sub>🐍 Python</sub>
+`RAG` `local LLM` `evaluation` · <sub>Python</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### 🪄 [SAM Automated Segmentation](https://github.com/elifyesilyurt/SAM-Automated-Segmentation)
+#### [SAM Automated Segmentation](https://github.com/elifyesilyurt/SAM-Automated-Segmentation)
 
 An image segmentation pipeline using Meta AI’s Segment Anything Model (ViT-H), with configurable mask generation for JPEG and PNG images.
 
-`👁️ computer vision` `✂️ segmentation` `🧠 deep learning` · <sub>🐍 Python</sub>
+`computer vision` `segmentation` `deep learning` · <sub>Python</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🐭 YOLOv8 Mouse Pose Estimation
+#### YOLOv8 Mouse Pose Estimation
 
 A custom YOLOv8 model for biomedical mouse pose estimation, trained with more than 5,000 labeled image frames.
 
-`🎯 YOLOv8` `📍 pose estimation` `👁️ computer vision` · <sub>🐍 Python</sub>
+`YOLOv8` `pose estimation` `computer vision` · <sub>Python</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### 🌊 [Global Water Usage Analysis](https://github.com/elifyesilyurt/global-water-usage-analysis)
+#### [Global Water Usage Analysis](https://github.com/elifyesilyurt/global-water-usage-analysis)
 
 An analysis of FAO AQUASTAT data, recognized with the **Selected Project** award at Ford Otosan & Kodluyoruz. Includes interactive visualizations and data preparation.
 
-`💧 data analysis` `📈 visualization` · <sub>🐍 Python</sub>
+`data analysis` `visualization` · <sub>Python</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🌸 [Çocuk Neşesi](https://cocuknesesi.com/)
+#### [Çocuk Neşesi](https://cocuknesesi.com/)
 
 Designed and built a child-focused website for “Meraklı Kıvılcımlar,” a digital sustainability magazine, with gamification and CSS animations.
 
-`🎨 frontend` `✨ UI/UX` · <sub>HTML · CSS</sub>
+`frontend` `UI/UX` · <sub>HTML · CSS</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### 💼 Experience
+#### Experience
 
 **Nebia Technology** · AI Intern, one-month internship  
 **Microsoft** · Artificial Intelligence Intern (Remote)
 
-`💡 applied AI` `🌱 RAG` `🤝 teamwork`
+`applied AI` `RAG` `teamwork`
 
 </td>
 </tr>
