@@ -10,8 +10,8 @@
   <a href="#agent-builder">🌸 Projects</a> ·
   <a href="#agent-researcher">💜 Focus</a> ·
   <a href="#agent-analyst">✨ Activity</a> ·
-  <a href="https://www.linkedin.com/in/elifyesilyurtt/">LinkedIn</a> ·
-  <a href="mailto:elifyesilyurt000@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/elifyesilyurtt/">💼 LinkedIn</a> ·
+  <a href="mailto:elifyesilyurt000@gmail.com">✉️ Email</a>
 </p>
 
 <em>I build AI applications that connect useful context with dependable answers.</em>
