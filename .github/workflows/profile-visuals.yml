@@ -2,7 +2,7 @@ name: Refresh profile visuals
 
 on:
   schedule:
-    - cron: "17 5 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]

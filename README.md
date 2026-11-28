@@ -115,8 +115,8 @@ Designed and built a child-focused website for “Meraklı Kıvılcımlar,” a 
 ## agent analyst
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Animated contribution graph — light theme" width="100%">
-  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Animated contribution graph — dark theme" width="100%">
+  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Animated snake following the same GitHub contribution calendar — light theme, refreshed every six hours" width="100%">
+  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Animated snake following the same GitHub contribution calendar — dark theme, refreshed every six hours" width="100%">
 </p>
 
 <p align="center">
