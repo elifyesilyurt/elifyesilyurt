@@ -20,6 +20,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install animation dependency
+        run: python -m pip install --upgrade Pillow
       - name: Build repository archive
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
