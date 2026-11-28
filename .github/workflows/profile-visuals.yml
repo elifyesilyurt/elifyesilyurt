@@ -1,0 +1,45 @@
+name: Refresh profile visuals
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build repository archive
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/render_readme.mjs
+      - name: Publish live repository archive
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          publish_dir: ./work
+          publish_branch: output-data
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build contribution animation
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - name: Publish contribution animation
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          publish_dir: ./dist
+          publish_branch: output
+          github_token: ${{ secrets.GITHUB_TOKEN }}
