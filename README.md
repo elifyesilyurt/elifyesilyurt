@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/profile-card-dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/profile-card-light.gif">
-  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/profile-card-light.gif" alt="Animated terminal profile card for Elif Yeşilyurt with contact links and AI context flow" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/terminal-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/terminal-light.gif">
+  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/terminal-light.gif" alt="Animated terminal profile with sequential output and visible AI context flow" width="100%">
 </picture>
 
 <p>
