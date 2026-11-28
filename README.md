@@ -115,13 +115,21 @@ Designed and built a child-focused website for “Meraklı Kıvılcımlar,” a 
 ## agent analyst
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake.gif#gh-light-mode-only" alt="Animated contribution graph — light theme" width="100%">
-  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake-dark.gif#gh-dark-mode-only" alt="Animated contribution graph — dark theme" width="100%">
+  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Animated contribution graph — light theme" width="100%">
+  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Animated contribution graph — dark theme" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&show_icons=true&theme=transparent&hide_border=true&title_color=E56FA8&icon_color=BA83E8&text_color=DCC9D6" alt="GitHub statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&layout=compact&theme=transparent&hide_border=true&title_color=BA83E8&text_color=DCC9D6" alt="Top languages">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&amp;show_icons=true&amp;hide_border=true&amp;bg_color=17121B&amp;title_color=F27DB2&amp;icon_color=CA9AEF&amp;text_color=EBDDE7&amp;ring_color=E56FA8">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&amp;show_icons=true&amp;hide_border=true&amp;bg_color=FFF8FC&amp;title_color=C63F82&amp;icon_color=9250BD&amp;text_color=493648&amp;ring_color=D94E91">
+    <img src="https://github-readme-stats.vercel.app/api?username=elifyesilyurt&amp;show_icons=true&amp;hide_border=true&amp;bg_color=FFF8FC&amp;title_color=C63F82&amp;icon_color=9250BD&amp;text_color=493648&amp;ring_color=D94E91" alt="GitHub statistics">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&amp;layout=compact&amp;hide_border=true&amp;bg_color=17121B&amp;title_color=CA9AEF&amp;text_color=EBDDE7">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&amp;layout=compact&amp;hide_border=true&amp;bg_color=FFF8FC&amp;title_color=9250BD&amp;text_color=493648">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elifyesilyurt&amp;layout=compact&amp;hide_border=true&amp;bg_color=FFF8FC&amp;title_color=9250BD&amp;text_color=493648" alt="Top languages">
+  </picture>
 </p>
 
 <picture>

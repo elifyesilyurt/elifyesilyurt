@@ -20,11 +20,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.x"
-      - name: Install animation dependency
-        run: python -m pip install --upgrade Pillow
       - name: Build repository archive
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -35,8 +30,13 @@ jobs:
           publish_dir: ./work
           publish_branch: output-data
           github_token: ${{ secrets.GITHUB_TOKEN }}
-      - name: Generate growing, wrapping contribution snake
-        run: python3 scripts/generate_snake.py
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=%23c63f82&color_dots=%23f6edf4%2C%23f0bfd8%2C%23e99bc2%2C%23d77cae%2C%23ba83e8
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23f27db2&color_dots=%23281c28%2C%23713b62%2C%23a94f87%2C%23d46ca7%2C%23ef8bc3
       - name: Publish contribution animation
         uses: peaceiris/actions-gh-pages@v4
         with:
