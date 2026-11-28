@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/ai-workspace.svg">
-  <img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/ai-workspace.svg" alt="Elif Yeşilyurt — applied AI workspace" width="100%">
-</picture>
+<img src="https://raw.githubusercontent.com/elifyesilyurt/elifyesilyurt/main/assets/boot.gif" alt="Animated terminal boot sequence — Elif Yeşilyurt" width="100%">
 
 <p>
   <a href="#agent-builder">🚀 Projects</a> ·
@@ -24,7 +21,7 @@
 I’m **Elif Yeşilyurt**, a Software Engineering student at Istanbul Health and Technology University. My work sits where **applied AI, retrieval and software engineering** meet: turning data and models into practical systems that can be evaluated and improved.
 
 I’m especially interested in what makes an AI application trustworthy in practice: relevant context, careful preprocessing, clear validation and evaluation that catches regressions.
-
+  
 <p align="center">
   <a href="#agent-orchestrator"><img src="https://img.shields.io/badge/01-orchestrator-20C9B7?style=for-the-badge&labelColor=111820" alt="Orchestrator"></a>
   <a href="#agent-researcher"><img src="https://img.shields.io/badge/02-researcher-BE6BEB?style=for-the-badge&labelColor=111820" alt="Researcher"></a>
